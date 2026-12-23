@@ -609,3 +609,98 @@ footer {
     }
 
 }
+
+/* UGE + UGDC DIGITAL ECOSYSTEM */
+
+.ecosystem,
+.projects,
+.workspace,
+.business-centre,
+.knowledge-centre {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.ecosystem,
+.workspace,
+.knowledge-centre {
+    background: #f4f6fa;
+}
+
+.ecosystem h2,
+.projects h2,
+.workspace h2,
+.business-centre h2,
+.knowledge-centre h2 {
+    color: #071b35;
+    margin-bottom: 15px;
+}
+
+.ecosystem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.ecosystem-grid .card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ecosystem-grid .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+.ecosystem-grid .card h3 {
+    color: #164b78;
+    margin-bottom: 12px;
+}
+
+.ecosystem-grid .card p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.ecosystem-grid .btn,
+.knowledge-centre .btn {
+    display: inline-block;
+    background: #e9ad37;
+    color: #071b35;
+    padding: 11px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ecosystem-grid .btn:hover,
+.knowledge-centre .btn:hover {
+    background: #164b78;
+    color: white;
+}
+
+footer a {
+    color: #e9ad37;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+
+    .ecosystem,
+    .projects,
+    .workspace,
+    .business-centre,
+    .knowledge-centre {
+        padding: 45px 5%;
+    }
+
+    .ecosystem-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
